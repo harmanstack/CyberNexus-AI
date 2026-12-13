@@ -44,3 +44,4 @@ CREATE TABLE IF NOT EXISTS scans (
 -- SELECT * FROM users;
 -- SELECT * FROM scans WHERE user_id = 1 ORDER BY created_at DESC;
 -- =====================================================================
+

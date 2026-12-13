@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/CyberNexus-AI.iml" filepath="$PROJECT_DIR$/CyberNexus-AI.iml" />
+      <module fileurl="file://$PROJECT_DIR$/cybernexus-ai.iml" filepath="$PROJECT_DIR$/cybernexus-ai.iml" />
     </modules>
   </component>
 </project>
