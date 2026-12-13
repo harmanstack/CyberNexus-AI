@@ -12,7 +12,7 @@ import java.util.Scanner;
  * Responsibilities:
  * 1. Print the CyberNexus AI startup banner.
  * 2. Instantiate and wire shared application dependencies (Scanner, AuthService, ScanService).
- * 3. Hand over control to ConsoleUI.
+ * 3. Hand over control to ConsoleUI
  * 4. Intercept uncaught exceptions with a global safety net so the terminal never crashes abruptly.
  * 5. Guarantee clean resource release (closing Scanner) inside a finally block upon exit.
  */
