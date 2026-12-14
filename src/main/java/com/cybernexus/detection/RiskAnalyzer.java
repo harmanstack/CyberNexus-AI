@@ -136,7 +136,7 @@ public class RiskAnalyzer {
         // 2. Scenario MEDIUM Risk (Insecure HTTP + Abused TLD)
         List<String> mediumReasons = List.of(
                 "Uses unencrypted HTTP instead of HTTPS",
-                "Uses a frequently abused top-level domain: .xyz"
+                "Uses a frequently abused TOP-LEVEL Domain: .xyz"
         );
         ScanResult mediumResult = analyzer.analyze("URL", "http://my-blog.xyz", mediumReasons);
         printResult("Scenario 2: Insecure Suspicious Link", mediumResult);

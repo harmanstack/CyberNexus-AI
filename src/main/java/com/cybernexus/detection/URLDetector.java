@@ -78,18 +78,18 @@ public class URLDetector extends AbstractDetector {
 
         // 2. Check for raw IP address hostname
         if (IP_HOST.matcher(url).find()) {
-            findings.add("Host is a raw IP address instead of a domain name");
+            findings.add("Host is a raw IP address instead of a DOMAIN NAME");
         }
 
         // 3. Check for credential/redirect masking via '@' symbol
         if (url.contains("@") || CREDENTIAL_IN_URL.matcher(input).find()) {
-            findings.add("URL contains '@' which can hide the real destination");
+            findings.add("URL contains '@' which can hide the real Destination");
         }
 
         // 4. Check for high-risk TLDs
         for (String tld : SUSPICIOUS_TLDS) {
             if (url.contains(tld)) {
-                findings.add("Uses a frequently abused top-level domain: " + tld);
+                findings.add("Uses a frequently abused TOP-LEVEL Domain: " + tld);
                 break;
             }
         }
@@ -97,7 +97,7 @@ public class URLDetector extends AbstractDetector {
         // 5. Check for URL shorteners
         for (String shortener : SHORTENERS) {
             if (url.contains(shortener)) {
-                findings.add("URL shortener hides the final destination (" + shortener + ")");
+                findings.add("URL shortener hides the final Destination (" + shortener + ")");
                 break;
             }
         }
@@ -166,7 +166,7 @@ public class URLDetector extends AbstractDetector {
             System.out.println("Testing URL: " + testUrl);
             List<String> findings = detector.detect(testUrl);
             if (findings.isEmpty()) {
-                System.out.println("  -> [CLEAN] No threat indicators detected.");
+                System.out.println("  -> [CLEAN] NO THREAT INDICATORS DETECTED.");
             } else {
                 for (String reason : findings) {
                     System.out.println("  -> [FLAGGED] " + reason);

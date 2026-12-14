@@ -165,7 +165,9 @@ public class MessageDetector extends AbstractDetector {
                     System.out.println("  -> [FLAGGED] " + reason);
                 }
             }
+
             System.out.println();
         }
+
     }
 }
