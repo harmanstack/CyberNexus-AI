@@ -5,9 +5,9 @@ import java.util.List;
 import java.util.regex.Pattern;
 
 /**
- * URLDetector implements rule-based heuristic threat detection for URLs.
+
  * Part of Tanisha's Assigned Responsibilities (Cybersecurity Detection Engine).
- *
+
  * Implements defensive checks:
  * 1. Unencrypted HTTP scheme
  * 2. Raw IP address hosts (bypassing DNS)
